@@ -158,7 +158,7 @@ O notebook encontra os dados sozinho: usa o CSV da pasta `data/` (ou da pasta at
 
 ### No Google Colab (recomendado)
 
-1. Abra o notebook no Colab: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sergiocapistrano/perfis-jogadores-futebol/blob/main/AMNS_Projeto_Futebol_22_23(1).ipynb) (ou **Arquivo → Abrir notebook → GitHub** e cole a URL deste repositório).
+1. Abra o notebook no Colab: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sergiocapistrano/perfis-jogadores-futebol/blob/main/projeto_final.ipynb) (ou **Arquivo → Abrir notebook → GitHub** e cole a URL deste repositório).
 2. Execute **Ambiente de execução → Executar tudo**. As células de instalação do `umap-learn` e do `hdbscan` rodam no caminho; se o Colab pedir para reiniciar a sessão, reinicie e execute tudo de novo.
 3. A execução completa leva alguns minutos, sobretudo as células da análise de sensibilidade (Parte 6).
 
@@ -202,7 +202,7 @@ Os resultados são reprodutíveis com a semente fixa (`SEED = 42`); pequenas dif
 .
 ├── README.md
 ├── requirements.txt
-├── AMNS_Projeto_Futebol_22_23.ipynb     # notebook completo (relatório técnico executável)
+├── projeto_final.ipynb     # notebook completo (relatório técnico executável)
 ├── slides.pdf                           # slides da apresentação
 └── data/
     ├── 2022-2023 Football Player Stats.csv   # dados brutos (Kaggle / FBref)
